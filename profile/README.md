@@ -1,67 +1,68 @@
-![ProofCommit — Critical backend systems. Built, modernized, and verified.](https://raw.githubusercontent.com/proofcommit/.github/main/profile/assets/proofcommit-banner.png)
+[![ProofCommit: critical backend systems. Built, modernized, and verified.](https://raw.githubusercontent.com/proofcommit/.github/main/profile/assets/proofcommit-banner.png)](https://proofcommit.com/)
 
 <div align="center">
 
-### Evidence before opinion.
-
-[Website](https://proofcommit.com/) · [Assessment](https://proofcommit.com/#assessment) · [Engineering articles](https://proofcommit.com/articles.html) · [Start a conversation](https://proofcommit.com/#brief)
+[Assessment](https://proofcommit.com/assessment) · [Services](https://proofcommit.com/services) · [Articles](https://proofcommit.com/articles) · [Start a project](https://proofcommit.com/contact)
 
 </div>
 
-ProofCommit is a backend engineering consultancy for teams running business-critical Java, Spring, and distributed systems.
+ProofCommit builds and modernizes business-critical Java, Spring, and distributed systems, and adds production AI with human oversight.
 
-We build reliable applications and integrations, modernize existing systems without unnecessary rewrites, and add production AI with human oversight. Every engagement leaves behind tests, security evidence, documentation, and operational understanding—not just changed code.
+**You work directly with [Ian Dancan](https://github.com/Dancan254)**, a backend engineer in Nairobi and co-founder of the Kenya Java User Group. He leads both the assessment and the engineering.
+
+## Public work, failures included
+
+**[InvoiceFlow](https://github.com/proofcommit/invoiceflow)** is our own reference application, not a client project. We upgrade it in public and keep the failed checks in the record.
+
+[![InvoiceFlow's upgrade path: Spring Boot 2.7 to 3.0 to 3.5 are done, and 4.x is next. On 3.5 the automated recipe passed but the app didn't, until two manual fixes brought back all 13 tests.](https://raw.githubusercontent.com/proofcommit/.github/main/profile/assets/upgrade-path.png)](https://proofcommit.com/proof-spring-boot-3-5)
+
+| Spring Boot | Status | What happened |
+| --- | --- | --- |
+| 2.7.18 → 3.0.13 | Merged | [The Jakarta jump](https://proofcommit.com/proof): Spring Security, SpringDoc, and the `javax` to `jakarta` move |
+| 3.0.13 → 3.5.16 | [In review](https://github.com/proofcommit/invoiceflow/pull/2) | [The recipe passed. The application didn’t.](https://proofcommit.com/proof-spring-boot-3-5) Two manual fixes later, all 13 tests passed |
+| 3.5.16 → 4.x | Next | |
+
+### What the scanner said
+
+![Dependency scanner findings fell from 115 on Spring Boot 3.0 to 71 on 3.5. 62 were resolved, 53 are still there, and 18 are new, from newer libraries.](https://raw.githubusercontent.com/proofcommit/.github/main/profile/assets/scan-before-after.png)
+
+The new findings stay listed for triage. A lower count is progress, not proof that a system is secure. [How we turn a scan into a plan](https://proofcommit.com/dependency-cve-triage)
+
+### From our security work
+
+[![The Keycloak lab: on version 26.8.2 the attacker becomes treasury-admin and the payout request returns 200. On the patched 26.8.3 the attacker stays the attacker and gets 403.](https://raw.githubusercontent.com/proofcommit/.github/main/profile/assets/keycloak-lab.png)](https://yourjavaguy.substack.com/p/cve-2026-127227-how-a-keycloak-session)
+
+**[A Keycloak session-state bug becomes a treasury admin token](https://yourjavaguy.substack.com/p/cve-2026-127227-how-a-keycloak-session)** breaks down CVE-2026-127227. You can [run the lab yourself](https://github.com/Dancan254/keycloak-cve-2026-127227), locally and with synthetic accounts.
 
 ## What we do
 
 | Build | Modernize | Apply AI |
 | --- | --- | --- |
-| Business APIs, event-driven workflows, and integrations designed for timeouts, retries, and duplicate messages. | Controlled Java and Spring upgrades, dependency remediation, and verification at every step. | Document processing and internal assistants with evaluations, human approval, and operational fallback. |
-| **You keep:** working slices, tests, telemetry, and documentation. | **You keep:** a supported system, passing tests, and before-and-after evidence. | **You keep:** a measured workflow and a fallback for when the model is wrong. |
+| Business APIs, event-driven workflows, and integrations designed for timeouts, retries, and duplicate messages. | Java and Spring upgrades one step at a time, with dependencies fixed and every step verified. | Document processing and internal assistants with evaluations, human approval, and a fallback. |
+| **You keep:** working slices, tests, telemetry, and documentation. | **You keep:** a supported system, passing tests, and before-and-after scans. | **You keep:** a measured workflow that still works when the model is wrong. |
 
 ## Know what to fix first
 
-Our **Production Readiness and Modernization Assessment** turns technical uncertainty into a prioritized engineering decision.
-
-We examine architecture, code, data, integrations, security, observability, and delivery. You receive:
+The **[Production Readiness and Modernization Assessment](https://proofcommit.com/assessment)** covers architecture, code, data, integrations, security, observability, and delivery. You receive:
 
 - A map of the system and its dependencies
-- Findings supported by inspectable evidence
-- Practical options and a phased roadmap
-- Quick wins—and what to deliberately leave alone
+- Findings with evidence and practical options
+- A prioritized roadmap in phases
+- Quick wins, and what to leave alone for now
 
-The roadmap belongs to you. Your own team can execute it, whether or not you continue with ProofCommit.
-
-## Public work, failures included
-
-**[InvoiceFlow](https://github.com/proofcommit/invoiceflow)** is our ProofCommit-owned reference application, not a client project. We are upgrading it in public and keeping the failed checks in the record.
-
-`Spring Boot 2.7.18 → 3.0.13 → 3.5.16 → 4.x next`
-
-- **[Part 1: The Jakarta jump](https://proofcommit.com/proof.html)** — Spring Security, SpringDoc, Jakarta, and verification before and after.
-- **[Part 2: The recipe passed. The application didn’t.](https://proofcommit.com/proof-spring-boot-3-5.html)** — the automated migration finished, tests exposed Flyway and SpringDoc failures, and two manual fixes restored all 13 tests.
-- **[Inspect the migration pull request](https://github.com/proofcommit/invoiceflow/pull/2)** — review the changed lines and verification evidence.
-- **[Read the engineering journal](https://proofcommit.com/articles.html)** — migrations, security findings, and production engineering with the code included.
+Scope, timeline, and a fixed price are written down before work begins. The roadmap is yours, whether or not you continue with us.
 
 ## How we work
 
-**Evidence before opinion.** You see the test, scan, or code behind a recommendation.
-
-**Architecture earns its place.** We justify each part by your needs, not by what is popular.
-
-**Controlled delivery.** Working slices, explicit verification, and no unnecessary rewrite or forced AI phase.
-
-**Your team keeps the knowledge.** Documentation and operational handover are part of the work.
-
-**Limited access by default.** Least privilege, suitable test environments, and written approval before disruptive testing.
+- **You see the evidence.** Every recommendation comes with the test, scan, or code behind it.
+- **No unnecessary rewrites.** Each part has to earn its place, AI included.
+- **Limited access by default.** Least privilege, and written approval before any disruptive testing.
 
 ---
 
 <div align="center">
 
-**Building or modernizing a critical backend system?**
-
-[Tell us what you’re running and what worries you.](https://proofcommit.com/#brief)
+**[Tell us what you’re running and what worries you.](https://proofcommit.com/contact?project=assessment)**
 
 Nairobi, Kenya · Working with teams anywhere
 
