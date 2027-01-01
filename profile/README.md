@@ -34,6 +34,8 @@ The new findings stay listed for triage. A lower count is progress, not proof th
 
 **[A Keycloak session-state bug becomes a treasury admin token](https://yourjavaguy.substack.com/p/cve-2026-127227-how-a-keycloak-session)** breaks down CVE-2026-127227. You can [run the lab yourself](https://github.com/Dancan254/keycloak-cve-2026-127227), locally and with synthetic accounts.
 
+**Purple Lab** ([proofcommit/purple-lab](https://github.com/proofcommit/purple-lab), private repo) is our scoped red-and-blue security testing tool in Java 25 and Spring AI. It probes web/API, Android and LLM integrations only inside an explicit allowlist, and a finding counts as proven only when a standalone script re-exploits it twice and a benign control passes. Candidate fixes are re-tested on throwaway branches before any draft PR is opened — the same proof-over-claims rule we apply to migrations.
+
 ## What we do
 
 | Build | Modernize | Apply AI |
