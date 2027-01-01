@@ -36,6 +36,13 @@ The new findings stay listed for triage. A lower count is progress, not proof th
 
 **Purple Lab** ([proofcommit/purple-lab](https://github.com/proofcommit/purple-lab), private repo) is our scoped red-and-blue security testing tool in Java 25 and Spring AI. It probes web/API, Android and LLM integrations only inside an explicit allowlist, and a finding counts as proven only when a standalone script re-exploits it twice and a benign control passes. Candidate fixes are re-tested on throwaway branches before any draft PR is opened — the same proof-over-claims rule we apply to migrations.
 
+Our security engineering tools (private org repositories — links open for org members):
+
+- **[Purple Lab](https://github.com/proofcommit/purple-lab)** — scoped AI red/blue exploit-and-defense testing (web/API, Android, LLM integrations); findings require two fresh PoC runs plus a benign control, and candidate fixes are re-tested on branches before draft PRs.
+- **[Spring Security Scanner](https://github.com/proofcommit/spring-security-scanner)** — deterministic, non-AI scanner for Spring Boot security misconfigurations, hardcoded secrets, CI workflow hygiene and OSV dependency CVEs, exporting SARIF and JSON with secret values redacted.
+- **[JWT Security Lab](https://github.com/proofcommit/jwt-security-lab)** and **[Fintech Security Lab](https://github.com/proofcommit/fintech-security-lab)** — local labs comparing vulnerable and hardened modes of the same app, with JUnit and Python attack suites that require the exploit to work on `vulnerable`, fail on `hardened` and leave benign controls green in both.
+
+
 ## What we do
 
 | Build | Modernize | Apply AI |
