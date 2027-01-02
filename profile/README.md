@@ -38,8 +38,7 @@ The new findings stay listed for triage. A lower count is progress, not proof th
 
 Our security engineering tools (private org repositories — links open for org members):
 
-- **[Purple Lab](https://github.com/proofcommit/purple-lab)** — scoped AI red/blue exploit-and-defense testing (web/API, Android, LLM integrations); findings require two fresh PoC runs plus a benign control, and candidate fixes are re-tested on branches before draft PRs.
-- **[Spring Security Scanner](https://github.com/proofcommit/spring-security-scanner)** — deterministic, non-AI scanner for Spring Boot security misconfigurations, hardcoded secrets, CI workflow hygiene and OSV dependency CVEs, exporting SARIF and JSON with secret values redacted.
+- **[Purple Lab](https://github.com/proofcommit/purple-lab)** — our one security tool (scoped AI red/blue exploit-and-defense testing across web/API, Android and LLM integrations, plus built-in deterministic Spring static scanning, CycloneDX SBOM export and Verify invariant replay). Findings require two fresh PoC runs plus a benign control, and candidate fixes are re-tested on branches before draft PRs. The static scanner and Verify engine live inside the Purple Lab monorepo rather than as separate tools to install (the earlier standalone `spring-security-scanner` and `proofcommit-verify` repos are kept for history during transition).
 - **[JWT Security Lab](https://github.com/proofcommit/jwt-security-lab)** and **[Fintech Security Lab](https://github.com/proofcommit/fintech-security-lab)** — local labs comparing vulnerable and hardened modes of the same app, with JUnit and Python attack suites that require the exploit to work on `vulnerable`, fail on `hardened` and leave benign controls green in both.
 
 
